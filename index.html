@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b5d2a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg">
+<title>Fairway</title>
+</head>
+<body>
+<main id="app">
+  <section id="play"></section>
+  <section id="card" hidden></section>
+  <section id="rounds" hidden></section>
+  <section id="courses" hidden></section>
+</main>
+<nav id="tabs">
+  <button data-tab="play">Play</button><button data-tab="card">Card</button>
+  <button data-tab="rounds">Rounds</button><button data-tab="courses">Courses</button>
+</nav>
+<div id="sheet" hidden></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
